@@ -1,0 +1,131 @@
+{
+  "heading": "Area and perimeter of composite shapes",
+  "topics": [
+    {
+        "heading": "Area and perimeter of composite shapes",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A figure consists of two squares, each of side 10 cm, joined side-by-side. What is the perimeter?"],
+    "options": [
+      { "text": "80 cm" },
+      { "text": "60 cm" },
+      { "text": "40 cm" },
+      { "text": "65 cm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["A figure consists of a rectangle 8 cm × 6 cm and a square of side 6 cm joined at one side. What is the perimeter?"],
+    "options": [
+      { "text": "40 cm" },
+      { "text": "36 cm" },
+      { "text": "46 cm" },
+      { "text": "50 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["A parallelogram with base 8 cm and side 5 cm is joined to a rectangle (8 cm × 3 cm) along the base.<br>Perimeter = ______ cm"],
+    "input": [""],
+    "answer": ["32"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["A triangle with sides 5 cm, 5 cm, and 6 cm is attached to a square along the 6 cm side. Find the perimeter."],
+    "options": [
+      { "text": "24 cm" },
+      { "text": "27 cm" },
+      { "text": "28 cm" },
+      { "text": "23 cm" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["A triangle with sides 5 cm, 6 cm, and 5 cm is attached to a rectangle (length 7 cm, width 5 cm) along the 5 cm side. Find perimeter."],
+    "options": [
+      { "text": "24 cm" },
+      { "text": "26 cm" },
+      { "text": "28 cm" },
+      { "text": "30 cm" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/3.png"
+  },
+  {
+    "questionNo": 6,
+    "question": ["A parallelogram with base 7 cm and side 5 cm is joined to a rectangle (7 cm × 3 cm) along the base.<br>Perimeter = ______ cm"],
+    "input": [""],
+    "answer": ["30"]
+  },
+  {
+    "questionNo": 7,
+    "question": ["Two right triangles (6 cm, 8 cm, 10 cm) are joined by their longest side (10 cm).<br>Perimeter = ______ cm"],
+    "input": [""],
+    "answer": ["28"]
+  },
+  {
+    "questionNo": 8,
+    "question": ["A trapezium has sides 6 cm, 4 cm, 8 cm, and 8 cm. If joined to a square (8 cm) along one 8 cm side.<br>Perimeter = ______ cm"],
+    "input": [""],
+    "answer": ["42"]
+  },
+  {
+    "questionNo": 9,
+    "question": ["A parallelogram (base 9 cm, side 7 cm) joined to triangle (7, 5, 4) along side 7 cm.<br>Perimeter = ______ cm"],
+    "input": [""],
+    "answer": ["34"]
+  },
+  {
+    "questionNo": 10,
+    "question": ["Two squares of side 10 cm joined at one side.<br>Perimeter = ______ cm"],
+    "input": [""],
+    "answer": ["60"]
+  },
+  {
+    "questionNo": 11,
+    "question": ["Parallelogram (base 8 ft, side 5 ft) joined to square (5 ft ) at base.<br>Perimeter = ______ ft"],
+    "input": [""],
+    "answer": ["36"],
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 12,
+    "question": ["The perimeter for the following complex figure is<br> ______ m"],
+    "input": [""],
+    "answer": ["73"],
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["The area of the following complex figure is ______ m<br>(Given that the height of triangle is 4m) "],
+    "input": [""],
+    "answer": ["186"],
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 14,
+    "question": ["The area of the following composite figure is ______ cm²"],
+    "input": [""],
+    "answer": ["504"],
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["The area of the following composite figure is ______ ft²"],
+    "input": [""],
+    "answer": ["1500"],
+    "image": "./assests/images/question/6.png"
+  }
+]
+
+
+
+
+      }
+  ]
+}
